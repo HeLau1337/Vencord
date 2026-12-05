@@ -23,4 +23,4 @@ src/userplugins
 
 ExtensionCache/
 /settings
-/skills/system/run-workflow/SKILL.md
+.env
